@@ -26,7 +26,7 @@ return (NULL);
 if (parent->left != NULL)
 {
 new_node->left = parent->left;
-parent->left = new_node;
+parent->left->parent = new_node;
 }
 parent->left = new_node;
 
